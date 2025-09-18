@@ -1,0 +1,10 @@
+
+body{
+    display: flex; align-items: center; justify-content: center; height: 60vh;
+}
+
+form{
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr; height: 50%; width: 30%;
+}
+
